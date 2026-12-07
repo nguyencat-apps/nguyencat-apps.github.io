@@ -1,7 +1,7 @@
 window.NC_PORTAL_CONFIG = Object.freeze({
   companyName: 'NGUYÊN CÁT',
   productName: 'NC APPS HYBRID',
-  publicBaseUrl: 'https://nguyencat.github.io',
+  publicBaseUrl: 'https://nguyencat-apps.github.io',
   logo: './brand.png',
   favicon: './brand.png',
   ownerUrl: 'https://script.google.com/macros/s/AKfycbxXzvkClZoIIW6IWiVgn2dQzhMsK3FdCIujuTguxLoJ__ZyhfpHewugDxE5qSHs-WFh/exec',
